@@ -1,4 +1,4 @@
-# Preview: global attractor in the Hénon map
+# Global attractor of the Hénon map
 
 We start by defining the Hénon map
 ```matlab
@@ -55,3 +55,5 @@ hold on;
 scatter(x(1,:),x(2,:),3,'k');
 ```
 <img src="https://github.com/gaioguy/GAIO/blob/master/doc/henon-attractor.png" width="400px"/>
+
+Note that the relative global attractor computed by GAIO (red) covers the attractor from simulation. In addition, it also covers the saddle fixed point at ~(-1.2,-0.25) and part of its unstable manifold.
