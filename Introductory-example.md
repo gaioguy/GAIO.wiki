@@ -1,4 +1,4 @@
-# Relative global attractor of the Hénon map
+### Relative global attractor of the Hénon map
 
 We start by defining the Hénon map
 ```matlab
