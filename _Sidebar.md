@@ -8,6 +8,8 @@
 
 [[The tree data structure]]
 
-## Reference
+[[References]]
+
+## Interface
 
 [[Tree]]
