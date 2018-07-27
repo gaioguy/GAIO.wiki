@@ -1,13 +1,12 @@
-### ... by downloading a zip-file
+1. Either
+   1. Download the zip-file and unpack it or
+   1. clone the repository: 
+   ```shell 
+   $ git clone https://github.com/gaioguy/GAIO.git
+   ```
 
-1. Download the zip-file
-1. Unpack the zip-file
 1. In Matlab, add the resulting folder to your path, e.g.
 
-    >> addpath(genpath('/Users/gaioguy/Downloads/GAIO-master'))
-
-### ... by cloning the github repository
-
-1. In a terminal, issue
-
-$ 
+```matlab
+>> addpath(genpath('/Users/gaioguy/GAIO'))
+```
