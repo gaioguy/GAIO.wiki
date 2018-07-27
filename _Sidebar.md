@@ -6,4 +6,6 @@
 
 [[The tree data structure]]
 
-[[Reference]]
+## Reference
+
+[[Tree]]
