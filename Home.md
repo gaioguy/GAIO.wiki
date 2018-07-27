@@ -3,12 +3,6 @@ GAIO (*Global Analysis of Invariant Objects*) is a C library and Matlab toolbox 
 * invariant manifolds (stable/unstable manifold of an arbitrary invariant set)
 * invariant measures, almost invariant sets, coherent sets
 * value functions for optimal control problems
-
-## Installation
-
-After unpacking the archive add the resulting folder to your Matlab path, e.g.
-
-    >> addpath(genpath('/Users/gaioguy/Downloads/GAIO-master'))
     
 ## References
 
