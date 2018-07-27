@@ -2,8 +2,8 @@
 
 [[Overview]]
 
-[[Introductory-example]]
+[[Introductory example]]
 
-[[The-tree-data-structure]]
+[[The tree data structure]]
 
 [[Reference]]
