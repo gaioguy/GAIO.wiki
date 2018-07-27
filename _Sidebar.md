@@ -1,6 +1,6 @@
 # GAIO
 
-[[Overview]]
+[[Home]]
 
 [[Introductory example]]
 
