@@ -26,7 +26,7 @@ You can visualize the boxes on a certain `depth` in 2D or 3D with `boxplot2`/`bo
 ```matlab
 >> boxplot2(t)
 ```
-<img src="https://github.com/gaioguy/GAIO/blob/master/doc/boxplot_1.png" width="600px"/>
+<img src="https://github.com/gaioguy/GAIO/blob/master/docs/boxplot_1.png" width="400px"/>
 
 Since the tree only contains the root node, only a single box is shown. You can also output the boxes in matrix form:
 ```matlab
@@ -54,7 +54,7 @@ Here, all leaves of the tree (which is only the root so far) are given the flag 
 ```matlab
 >> boxplot2(t)
 ```
-<img src="https://github.com/gaioguy/GAIO/blob/master/doc/boxplot_2.png" width="600px"/>
+<img src="https://github.com/gaioguy/GAIO/blob/master/docs/boxplot_2.png" width="400px"/>
 
 You can also set flags in certain nodes only. The most common case is that you have a set of points and you would like to set some flag in each node/box which contains at least one of these points:
 ```matlab
