@@ -1,9 +1,7 @@
-## Tree
-
 ```matlab
-tree = Tree(C, R) 
+tree = Tree(center, radius) 
 ```
-creates an empty tree with an outer box of center C and radius R.
+creates an empty tree with an outer box of center `center` and radius `radius`.
 ```matlab
 tree = Tree('filename') 
 ```
