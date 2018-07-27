@@ -14,7 +14,7 @@ for k = 1:n,
 end               
 scatter(x(10:end,1),x(10:end,2),2,'k'); 
 ```
-<img src="https://github.com/gaioguy/GAIO/blob/master/doc/henon-simulation.png" width="400px"/>
+<img src="https://github.com/gaioguy/GAIO/blob/master/docs/henon-simulation.png" width="400px"/>
 
 In order to begin the GAIO computation we initialize the tree data structure
 ```matlab
@@ -54,6 +54,6 @@ boxplot2(t,'edgecolor','r');
 hold on
 scatter(x(10:end,1),x(10:end,2),10,'k');
 ```
-<img src="https://github.com/gaioguy/GAIO/blob/master/doc/henon-attractor.png" width="400px"/>
+<img src="https://github.com/gaioguy/GAIO/blob/master/docs/henon-attractor.png" width="400px"/>
 
 Note that the relative global attractor computed by GAIO (red) covers the attractor from simulation. In addition, it also covers the saddle fixed point at ~(-1.1,-0.35) and part of its unstable manifold.
