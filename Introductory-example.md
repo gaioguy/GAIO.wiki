@@ -2,7 +2,7 @@
 
 We start by defining the Hénon map
 ```matlab
-a = 1.3; b = 0.2;                                       
+a = 1.4; b = 0.3;                                       
 f = @(x) [1-a*x(:,1).^2+x(:,2)  b*x(:,1)];              
 ```
 A simple simulation will show the global attractor
